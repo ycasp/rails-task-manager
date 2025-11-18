@@ -2,5 +2,5 @@
 <p><%= @task.details %></p>
 <p>Status: <%= @task.completed ? "done :)" : "to be done!" %></p>
 <%= button_to "Edit Task", edit_task_path(@task.id), method: :get  %>
-<%= button_to "Delete Task", delete_task_path(@task.id), data: { "turbo-method": :delete, turbo_confirm: 'Are you sure?' } %>
+<%= link_to "Delete Task", task_path(@task.id), data: { "turbo-method": :delete, turbo_confirm: 'Are you sure?' } %>
 <%= button_to "Back to Tasks", tasks_path, method: :get  %>
